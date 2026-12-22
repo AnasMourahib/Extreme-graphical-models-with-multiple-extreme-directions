@@ -1,0 +1,22 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Private files, never pushed
+.private/
+
+# Simulation logs and test results
+simulation/logs/*
+!simulation/logs/.gitkeep
+simulation/results_test/
+
+# Case study logs and test results
+case_study/logs/*
+!case_study/logs/.gitkeep
+case_study/results_test/
+case_study/pls/src/*.so
+case_study/pls/src/*.o
+
+# Python bytecode
+__pycache__/
